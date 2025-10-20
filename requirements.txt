@@ -1,0 +1,4 @@
+kaggle
+python-dotenv
+pandas
+matplotlib
